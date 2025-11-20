@@ -1,0 +1,18 @@
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<root>
+  <header eventId="0" eventName="partReceived" version="1.0" eventSwitch="1000" contentType="3">
+    <location lineNo="3" statNo="10" statIdx="1" fuNo="1" workPos="1" toolPos="1" application="PLC" processName="TMC_BodyControl" processNo="10" />
+  </header>
+  <event>
+    <partReceived identifier="2J5BAA0828" typeVar="" typeNo="" typeVersion="" />
+  </event>
+  <body>
+    <items>
+      <item name="routeListName" value="TMC8_Machining" dataType="8" />
+    </items>
+    <structs>
+      <workPart nextProcessNo="4" />
+    </structs>
+  </body>
+</root>
